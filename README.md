@@ -2,6 +2,8 @@
 
 I'm an Electronics Engineering (IoT) student at MITS Gwalior. I build the software on both sides of a sensor reading, from the firmware that reports it to the dashboard that helps someone use it.
 
+[Explore my 3D portfolio](https://dakshbhadouriaportfolio.web.app/)
+
 ### Start here
 
 | Project | What to explore |
@@ -19,4 +21,4 @@ I'm an Electronics Engineering (IoT) student at MITS Gwalior. I build the softwa
 | Web applications | [Ethara Task Manager](https://github.com/slayer-tron/ethara-projects) · [3D Portfolio](https://github.com/slayer-tron/portfolio-3d) · [Resume Match](https://github.com/slayer-tron/resume-match) · [Stream Catalog](https://github.com/slayer-tron/stream-catalog) |
 | Desktop tools | [CPU Bench](https://github.com/slayer-tron/cpu-bench) · [Budgie meeting transcription prototype](https://github.com/slayer-tron/budgie) |
 
-[Portfolio website](https://slayer-tron.github.io/daksh_bhadouria.github.io/) · [Try the Ethara Task Manager](https://daksh-bhadouria-taskmanager-app.web.app/)
+[Earlier portfolio](https://slayer-tron.github.io/daksh_bhadouria.github.io/) · [Try the Ethara Task Manager](https://daksh-bhadouria-taskmanager-app.web.app/)
