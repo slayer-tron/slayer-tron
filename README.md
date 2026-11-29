@@ -9,7 +9,7 @@ I'm an Electronics Engineering (IoT) student at MITS Gwalior. I build the softwa
 | [**CampusIQ**](https://github.com/slayer-tron/campusiq) | Follow a simulated room reading through Firestore, a Python forecasting service and a Next.js dashboard. The chart above comes from the project's 43,200-row synthetic dataset. |
 | [**CampusOS**](https://github.com/slayer-tron/campus-os) | Run a campus on a laptop. The React dashboard and SQLite API show occupancy, cumulative energy use and equipment state as the simulator runs. |
 | [**Forest Fire Monitor**](https://github.com/slayer-tron/forest-fire-monitor) | Inspect how an ESP8266 sensor node and an OpenCV color detector combine environmental readings and camera signals into a risk estimate. |
-| [**Snakes & Ladders**](https://github.com/slayer-tron/Snake-and-ladder-game) | Open a single HTML file, roll the dice and play on the same screen. |
+| [**Snakes & Ladders**](https://github.com/slayer-tron/Snake-and-ladder-game) | Roll the dice and play with a friend on the same screen. [Play in your browser](https://snakes-and-ladders-live.vercel.app/) |
 
 ### More projects
 
